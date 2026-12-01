@@ -15,7 +15,12 @@ IP 查询、网络诊断、浏览器检测与 AI 服务状态工具箱。
 
 <!-- sponsors:start -->
 
-[<img src="public/sponsors/proxy-seller-zh.png" alt="Proxy-Seller：住宅代理 · ISP · IPv4/IPv6 · 移动代理，优惠码 ONEIP 立享 85 折" width="298" height="44" />](https://proxy-seller.com/?partner=C23994CEA11142E6)
+<!-- RapidProxy: README only; 2026-12-01 00:00:00 through 2026-12-31 23:59:59 (UTC+8). -->
+<!-- Keep banners at 32% width for up to three sponsors per row. -->
+<p align="left">
+  <a href="https://proxy-seller.com/?partner=C23994CEA11142E6"><img src="docs/sponsors/proxy-seller-zh.png" alt="Proxy-Seller：住宅代理 · ISP · IPv4/IPv6 · 移动代理，优惠码 ONEIP 立享 85 折" width="32%" /></a>
+  <a href="https://www.rapidproxy.io/?ref=oneip"><img src="docs/sponsors/rapidproxy.png" alt="RapidProxy：90M+ 全球住宅 IP，195+ 国家/地区，流量永久有效，低至 $0.55/GB，支持 HTTP(S) / SOCKS5" width="32%" /></a>
+</p>
 
 [广告位招租](mailto:ip@huzhihui.com) · [<img src="public/contact/wechat.svg" alt="" width="14" height="14" /> 微信联系](public/contact/wechat.jpg)
 <!-- sponsors:end -->
